@@ -111,7 +111,7 @@ Vignan's Institute of Management and Technology for Women
 
 📧 **Email:** [sindhutangella1416@gmail.com](mailto:sindhutangella1416@gmail.com)
 
-🐙 **GitHub:** [sindhutangella1416](https://github.com/sindhutangella1416)
+🐙 **GitHub:** [Tangella-Sindhu](https://github.com/Tangella-Sindhu)
 
 💼 **LinkedIn:** [Tangella Sindhu](https://www.linkedin.com/in/tangella-sindhu-692782351/)
 
