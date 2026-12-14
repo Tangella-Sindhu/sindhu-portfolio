@@ -98,8 +98,7 @@ Vignan's Institute of Management and Technology for Women (VMTW)
 - [Infosys Springboard Internship 7.0 (B2) - AI-Powered Smart Irrigation System](https://infyspringboard.onwingspan.com/public-assets/infosysheadstart/cert/4480a25a-54f4-40ec-a68b-f75eaee6beb4/eb4e7362-2eb6-4a70-bc1b-5584173259ad.pdf)
 - [Deloitte Australia - Data Analytics Job Simulation (Forage)](https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_5beijd2XkGBZHSDCQ_1795887870162_completion_certificate.pdf)
 - [Introduction to Data Science - Cisco Networking Academy](https://www.linkedin.com/in/tangella-sindhu-692782351/details/certifications/)
-- VI-HACK-2K26 Hackathon - VMTW
-- Power BI - Microsoft Elevate (AICTE)
+
 
 ---
 
